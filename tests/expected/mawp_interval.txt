@@ -1,0 +1,5 @@
+5 yr, 1x loss: wall 5.80 mm, MAWP 9.51 MPa, holds
+5 yr, 2x loss: wall 4.80 mm, MAWP 7.87 MPa, holds
+8 yr, 1x loss: wall 5.20 mm, MAWP 8.53 MPa, holds
+8 yr, 2x loss: wall 3.60 mm, MAWP 5.90 MPa, FAILS
+required 3.66 mm, half life 7.9 yr
